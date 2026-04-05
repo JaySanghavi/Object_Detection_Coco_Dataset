@@ -1,4 +1,4 @@
-# Object Detection using COCO Dataset
+# Object Detection and Tracking using COCO Dataset
 
 ## Overview
 
